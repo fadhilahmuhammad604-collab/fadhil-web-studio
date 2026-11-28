@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payment Simulator | FADHIL WEB STUDIO</title>
+    <link rel="stylesheet" href="payment.css">
+</head>
+<body>
+
+<header>
+    <h2>FADHIL <span>WEB STUDIO</span></h2>
+    <small>PAYMENT SIMULATOR</small>
+</header>
+
+<main>
+    <section class="hero">
+        <p>DEMO PAYMENT SYSTEM</p>
+        <h1>Payment Center</h1>
+        <p>Simulasi transaksi pembayaran jasa website.</p>
+    </section>
+
+    <section class="panel">
+        <h2>Buat Pesanan</h2>
+
+        <label>Nama pelanggan</label>
+        <input id="customer" placeholder="Masukkan nama">
+
+        <label>Email pelanggan</label>
+        <input id="email" type="email" placeholder="Masukkan email">
+
+        <label>Pilih paket</label>
+        <select id="package">
+            <option value="150000">Basic - Rp150.000</option>
+            <option value="350000">Standard - Rp350.000</option>
+            <option value="750000">Premium - Rp750.000</option>
+        </select>
+
+        <label>Metode pembayaran simulasi</label>
+        <select id="method">
+            <option>QRIS Demo</option>
+            <option>Transfer Bank Demo</option>
+            <option>E-Wallet Demo</option>
+        </select>
+
+        <div class="total">
+            <span>Total pembayaran</span>
+            <h2 id="total">Rp150.000</h2>
+        </div>
+
+        <button id="payButton">Buat Simulasi Pembayaran</button>
+
+        <p class="notice">
+            DEMO SAJA — Tidak menerima atau memproses uang sungguhan.
+        </p>
+    </section>
+
+    <section class="panel" id="receipt" hidden>
+        <h2>Invoice Simulasi</h2>
+        <div id="receiptContent"></div>
+        <button onclick="window.print()">Cetak Invoice</button>
+    </section>
+
+    <section class="panel">
+        <h2>Riwayat Transaksi</h2>
+        <div id="history">Belum ada transaksi.</div>
+    </section>
+</main>
+
+<footer>
+    FADHIL WEB STUDIO © 2026
+    <p>Educational Payment Simulator</p>
+</footer>
+
+<script src="payment.js"></script>
+</body>
+</html>
