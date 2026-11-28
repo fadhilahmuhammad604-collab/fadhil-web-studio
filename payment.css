@@ -1,0 +1,168 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background: #080d19;
+    color: #f8fafc;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    padding: 24px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #263247;
+}
+
+header span {
+    color: #38bdf8;
+}
+
+header small {
+    color: #4ade80;
+}
+
+main {
+    max-width: 850px;
+    width: 90%;
+    margin: auto;
+}
+
+.hero {
+    padding: 65px 0 35px;
+}
+
+.hero p:first-child {
+    color: #38bdf8;
+    letter-spacing: 3px;
+    font-size: 12px;
+}
+
+.hero h1 {
+    font-size: 45px;
+    margin: 15px 0;
+}
+
+.hero p:last-child {
+    color: #94a3b8;
+}
+
+.panel {
+    background: #111c30;
+    border: 1px solid #26364d;
+    padding: 28px;
+    border-radius: 14px;
+    margin-bottom: 25px;
+}
+
+.panel h2 {
+    margin-bottom: 22px;
+}
+
+label {
+    display: block;
+    margin: 18px 0 8px;
+    color: #cbd5e1;
+}
+
+input, select {
+    width: 100%;
+    padding: 14px;
+    background: #080d19;
+    color: white;
+    border: 1px solid #34445d;
+    border-radius: 8px;
+}
+
+.total {
+    background: #0b263b;
+    padding: 20px;
+    margin: 25px 0;
+    border-radius: 10px;
+}
+
+.total h2 {
+    color: #38bdf8;
+    margin: 10px 0 0;
+}
+
+button {
+    width: 100%;
+    padding: 15px;
+    background: #0284c7;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background: #0369a1;
+}
+
+.notice {
+    color: #fbbf24;
+    font-size: 12px;
+    text-align: center;
+    margin-top: 17px;
+}
+
+#receiptContent, #history {
+    line-height: 2;
+    overflow-wrap: anywhere;
+}
+
+#receiptContent {
+    margin-bottom: 20px;
+}
+
+footer {
+    text-align: center;
+    padding: 35px;
+    color: #94a3b8;
+    border-top: 1px solid #263247;
+}
+
+footer p {
+    font-size: 12px;
+    margin-top: 8px;
+}
+
+@media(max-width: 600px) {
+    header {
+        padding: 20px 5%;
+        gap: 10px;
+    }
+
+    .hero h1 {
+        font-size: 35px;
+    }
+
+    .panel {
+        padding: 20px;
+    }
+}
+
+@media print {
+    body {
+        background: white;
+        color: black;
+    }
+
+    header, .hero, .panel:not(#receipt), footer,
+    #receipt button {
+        display: none;
+    }
+
+    #receipt {
+        display: block;
+        background: white;
+        color: black;
+        border: none;
+    }
+}
